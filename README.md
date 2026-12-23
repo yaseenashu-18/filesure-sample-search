@@ -2,7 +2,7 @@
 
 A fast, typo-tolerant company search page over FileSure's 600-company sample dataset, built for the **FileSure AI Builder Intern** assignment. Designed for chartered accountants, lawyers, and business owners to find and distinguish similar companies at a glance on both desktop and mobile.
 
-**[Live Demo](https://filesure-company-search-yaseen.vercel.app/)** · **[Repository](https://github.com/yaseenashu-18/filesure-sample-search)**
+**[Live Demo](https://filesure-sample-search.vercel.app/)**
 
 ## Features
 
@@ -74,7 +74,3 @@ node tests/dom.test.js      # 23 checks: layout, CSV load, search, filters, moda
 - Phonetic matching and Hindi transliteration support
 - Side-by-side comparison tray for near-duplicate companies
 - Server-side search for larger datasets
-
----
-
-Built by [yaseenashu18](https://github.com/yaseenashu-18)
